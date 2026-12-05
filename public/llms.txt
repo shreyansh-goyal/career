@@ -1,0 +1,41 @@
+# Shreyansh Goyal
+
+> Full stack developer in New Delhi, India, with 5 years of experience. Consultant at Deloitte since August 2024; previously Software Engineer at Crimson AI (Enago), Associate Software Engineer at LCX, and at Nagarro. Works across Angular, React, Vue, Node.js and Electron, with a focus on web performance and large monorepos, and builds RAG and LLM applications. B.Tech in Computer Science Engineering (CGPA 8.97) from Bhagwan Parshuram Institute of Technology, GGSIPU. Open to full stack and AI engineering roles in India or remote. Email: shreyanshgoyal90@gmail.com
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/alwaysunny/)
+- [GitHub](https://github.com/shreyansh-goyal)
+- [Medium](https://medium.com/@shreyanshgoyal90)
+
+## Projects
+
+- [Footnote](https://github.com/shreyansh-goyal/footnote): Python RAG pipeline that answers questions from Obsidian notes and cites the source note for every claim as a numbered footnote.
+- [Geofence Alert System](https://github.com/shreyansh-goyal/geofence-alert-system) ([live](https://geofence-alert-system-green.vercel.app)): real-time vehicle geofencing. React + Leaflet dashboard, Go API, PostGIS point-in-polygon detection with a spatial index, WebSocket alerts, Docker Compose.
+- [Job Application Tracker](https://github.com/shreyansh-goyal/Job-Application-Tracker): Node.js/Express/MongoDB REST API with JWT refresh tokens, Redis rate limiting, Helmet, Swagger, Winston logging, Docker and GitHub Actions CI/CD.
+- [Fast-N-Speedy](https://github.com/shreyansh-goyal/Fast-N-Speedy): Angular food-delivery MVP with user, admin and delivery-partner apps, lazy-loaded modules and Socket.IO order updates.
+- [LinkedIn Profile Viewer](https://github.com/shreyansh-goyal/Linkedin-Profile-Viewing-Agent): LangChain agent that finds the best-matching LinkedIn profile for a description of a person.
+
+## Experience
+
+- Deloitte, Consultant (Aug 2024 – present, New Delhi): built an Angular 18 + Nx 19 monorepo shared by web and Electron (100+ libraries); cut Total Blocking Time from 9,400 ms to 800 ms (91%), FCP 2.0 s to 1.1 s, LCP 2.5 s to 1.8 s; designed four NgRx feature stores behind a facade; cross-screen communication in Electron; 1,300+ commits.
+- Crimson AI (Enago), Software Engineer (Apr 2022 – Jun 2024, Mumbai): led frontend for two UI revamps; moved billing to prepaid Stripe plans with card and UPI flows; serverless backends and OpenAI integrations.
+- LCX, Associate Software Engineer (Jun 2021 – Feb 2022): authentication microservice (sign-up, KYC, single sign-on) and rate limiting.
+- Nagarro, Software intern then Associate Software Engineer (Jan 2021 – Sep 2021, Gurugram).
+- Tata Power, Intern (Jun – Jul 2019): customer data analysis for the e-bill campaign.
+
+## Articles
+
+- [Web Workers: why moving work off the main thread isn't always faster](https://medium.com/@shreyanshgoyal90/web-workers-why-moving-work-off-the-main-thread-isnt-always-faster-2f1da1dc3490) (Oct 2026)
+- [Sticking to webpack, part I](https://medium.com/@shreyanshgoyal90/sticking-to-webpack-part-i-14dd7f72ee23) (Oct 2019)
+- [Sticking to webpack, part II](https://medium.com/@shreyanshgoyal90/sticking-to-webpack-part-ii-3eeb53c25d96) (Oct 2019)
+- [Understanding observables in Angular RxJS](https://medium.com/@shreyanshgoyal90/understanding-observables-in-angular-rxjs-b4d32993f4d6) (Jun 2019)
+
+## Education and certifications
+
+- B.Tech, Computer Science Engineering, BPIT (GGSIPU), 2017–2021, CGPA 8.97
+- Full Stack Development, Scaler, 2022–2023
+- Kendriya Vidyalaya: Class 12 science 88.2%, Class 10 CGPA 9.8
+- NVIDIA: Building AI Agents with Large Language Models (Nov 2026); Building RAG Agents with LLMs (Oct 2026)
+- Anthropic: Claude Certified Developer – Foundations (Aug 2026); Claude Code 101, Claude Platform 101, Claude 101 (Jul 2026)
+- Udacity: Become a React Developer Nanodegree
