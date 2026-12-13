@@ -18,6 +18,23 @@ export const person = {
 
 export const projects = [
   {
+    slug: 'ouch',
+    name: 'Ouch',
+    tagline: 'When the datacenter goes down, the client’s credit settles itself.',
+    why: 'SLA credits are usually worked out by hand from contracts nobody rereads. In Ouch, AI reads each contract into rules but asks instead of guessing, plain code does the maths, a person approves, and the credit lands on the next Stripe invoice.',
+    did: [
+      'Contract agent on OpenAI structured outputs: every field may be "not stated", and each gap, ambiguity or Stripe mismatch becomes a question card that must be answered before the rules are saved.',
+      'Credit calculation as a pure, tested function: outages clipped to the month, maintenance windows across time zones, minimum outage length, tiered or per-hour rules, caps, and base or metered usage charges.',
+      'Stripe Billing end to end: approval adds a negative invoice item, signed webhooks track the invoice to paid, and test clocks close a month on demand.',
+      'A datacenter simulator that takes servers down live, a client portal with uptime reports, and one Railway service that serves both the API and the React app.',
+    ],
+    stack: ['Node.js', 'React', 'MongoDB', 'OpenAI', 'Stripe Billing', 'Railway'],
+    image: '',
+    video: '/projects/ouch.mp4',
+    demo: '',
+    code: 'https://github.com/shreyansh-goyal/Ouch',
+  },
+  {
     slug: 'footnote',
     name: 'Footnote',
     tagline: 'Ask your notes a question. Get an answer with its sources.',

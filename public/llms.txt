@@ -10,6 +10,7 @@
 
 ## Projects
 
+- [Ouch](https://github.com/shreyansh-goyal/Ouch): internal SLA settlement tool for a datacenter. An OpenAI agent reads client contracts into credit rules and raises question cards instead of guessing; a pure, tested function calculates uptime credits on metered Stripe bills; a person approves and the credit lands on the next invoice. Node, React, MongoDB, Stripe Billing, Railway.
 - [Footnote](https://github.com/shreyansh-goyal/footnote): Python RAG pipeline that answers questions from Obsidian notes and cites the source note for every claim as a numbered footnote.
 - [Geofence Alert System](https://github.com/shreyansh-goyal/geofence-alert-system) ([live](https://geofence-alert-system-green.vercel.app)): real-time vehicle geofencing. React + Leaflet dashboard, Go API, PostGIS point-in-polygon detection with a spatial index, WebSocket alerts, Docker Compose.
 - [Job Application Tracker](https://github.com/shreyansh-goyal/Job-Application-Tracker): Node.js/Express/MongoDB REST API with JWT refresh tokens, Redis rate limiting, Helmet, Swagger, Winston logging, Docker and GitHub Actions CI/CD.

@@ -63,6 +63,22 @@ function Hero() {
 }
 
 function Shot({ project }) {
+  if (project.video) {
+    return (
+      <video
+        className="shot-img"
+        src={project.video}
+        poster={project.image || undefined}
+        autoPlay
+        muted
+        loop
+        playsInline
+        controls
+        preload="metadata"
+        aria-label={`${project.name} product video`}
+      />
+    );
+  }
   if (project.image) {
     return <img className="shot-img" src={project.image} alt={`Screenshot of ${project.name}`} loading="lazy" />;
   }
@@ -105,7 +121,7 @@ function Projects() {
       <div className="wrap">
         <div className="section-head reveal">
           <h2>Projects</h2>
-          <p>Four things I’ve built, what makes each one interesting, and exactly what I did.</p>
+          <p>Five things I’ve built, what makes each one interesting, and exactly what I did.</p>
         </div>
         {projects.map((p, i) => <Project key={p.slug} project={p} index={i} />)}
         <div className="more reveal">
